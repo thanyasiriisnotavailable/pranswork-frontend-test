@@ -1,0 +1,102 @@
+/* Map container section */
+.map-section {
+  padding: 80px 20px;
+  background: radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.05) 0%, transparent 50%);
+}
+
+/* Two-column wrapper */
+.map-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* Mobile responsive */
+}
+
+/* Text on the left */
+.map-info {
+  order: 1; /* Appears first */
+  flex: 1 1 400px;
+  padding: 40px;
+}
+
+/* Map on the right */
+.map-container {
+  order: 2; /* Appears second */
+  flex: 1 1 550px; /* Adjusted flex-basis */
+  height: 300px;
+  border-radius: 16px; 
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden; /* Ensures the border-radius is applied to the iframe */
+  border: 1px solid #e2e8f0;
+}
+
+/* Make iframe fill the container */
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.map-info h4 {
+  background: var(--gradient-elegant);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.map-info p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+.map-info p:last-child {
+  margin-bottom: 0;
+}
+
+.map-info hr {
+  border: none;
+  height: 1px;
+  background-color: #e2e8f0;
+  margin: 24px 0;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+}
+
+.contact-item span {
+  color: #1e293b;
+  font-weight: 500;
+  margin-right: 12px;
+  min-width: 60px;
+}
+
+.contact-link {
+  color: #4338ca;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #312e81;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .map-info,
+  .map-container {
+    order: 0;
+  }
+}
